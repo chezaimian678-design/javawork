@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="10 万点两两距离计算，单线程 11.811 秒，四线程 3.092 秒">
+  <rect width="640" height="360" fill="white"/>
+  <g font-family="Microsoft YaHei, sans-serif" fill="#193451">
+    <text x="28" y="36" font-size="20" font-weight="bold">10 万点两两距离计算耗时</text>
+    <text x="607" y="36" text-anchor="end" font-size="17" fill="#00766a">加速比 3.82 倍</text>
+    <path d="M80 90H610M80 162H610M80 234H610M80 306H610" stroke="#d4dfe8"/>
+    <g font-size="14" text-anchor="end">
+      <text x="67" y="95">12 秒</text><text x="67" y="167">8 秒</text>
+      <text x="67" y="239">4 秒</text><text x="67" y="311">0 秒</text>
+    </g>
+    <rect x="151" y="93.408" width="120" height="212.592" fill="#345e90"/>
+    <rect x="417" y="250.351" width="120" height="55.649" fill="#078277"/>
+    <g font-size="17" text-anchor="middle">
+      <text x="211" y="82">11.811 秒</text><text x="477" y="239">3.092 秒</text>
+      <text x="211" y="335">单线程</text><text x="477" y="335">四线程</text>
+    </g>
+  </g>
+</svg>
