@@ -38,17 +38,15 @@ public class GenericRepository<T extends Serializable> implements Repository<T> 
     @Override
     public void save(String filePath) throws IOException {
         try (ObjectOutputStream out = new ObjectOutputStream(
-                new BufferedOutputStream(new FileOutputStream(filePath)))) {
-            out.writeObject(memoryStore);
-        }
+        new BufferedOutputStream(new FileOutputStream(filePath)))) {
+    out.writeObject(memoryStore);}
     }
 
     @Override
-    @SuppressWarnings("unchecked")
     public void load(String filePath) throws IOException, ClassNotFoundException {
         try (ObjectInputStream in = new ObjectInputStream(
-                new BufferedInputStream(new FileInputStream(filePath)))) {
-            memoryStore = (List<T>) in.readObject();
-        }
+        new BufferedInputStream(new FileInputStream(filePath)))) {
+    memoryStore = (List<T>) in.readObject();
     }
+}
 }
